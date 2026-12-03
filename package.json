@@ -1,0 +1,11 @@
+{
+  "name": "chess",
+  "version": "1.0.0",
+  "description": "Single-file browser chess with robot, coach and game review",
+  "private": true,
+  "scripts": {
+    "test": "node tests/perft.test.js && node tests/ui.test.js"
+  },
+  "devDependencies": { "jsdom": "^26.0.0" },
+  "license": "MIT"
+}
